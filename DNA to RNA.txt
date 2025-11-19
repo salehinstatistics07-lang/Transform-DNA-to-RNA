@@ -1,0 +1,11 @@
+# DNA to RNA Transcription
+
+def dna_to_rna(dna_seq):
+    dna_seq = dna_seq.upper()
+    rna_seq = dna_seq.replace("T", "U")
+    return rna_seq
+
+# Example
+dna_sequence = input("Enter a DNA sequence: ")
+rna_sequence = dna_to_rna(dna_sequence)
+print("RNA Sequence:", rna_sequence)
